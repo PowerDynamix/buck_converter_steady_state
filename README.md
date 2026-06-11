@@ -1,0 +1,5 @@
+# Buck Converter Steady State Calculator
+
+Given input voltage, duty cycle, and load resistance, this program works on computing output voltage, inductor ripple current, and capacitor ripple voltage using the ideal equations.
+
+Buck converters at a steady state balances out energy in the circuit, leaving its net voltage zero. The output voltage needed is determined from the duty cycle of the power switch, leading to a proportional value where where sum(V)=V_in-V_L-V_out=0, where V_L=V_in-V_out while the switch is on; Try it out with 12 V of input and a duty cycle of 0.4. This ensures you are able to figure out maximum amount of voltage emitted out of the switch. However, this assumes ideal conditions, otherwise, you need to take in consideration of voltage emitted out of the diode and switch.
